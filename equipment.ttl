@@ -4,7 +4,6 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix emmo: <https://w3id.org/emmo#> .
 @prefix equipment: <https://w3id.org/batteryequipment/public/ontology#> .
-#@prefix : <http://example.org/ontology/unknown#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix battinfo: <http://w3id.org/battinfo#> .
 @prefix chameo: <https://w3id.org/emmo/domain/characterisation-methodology/chameo#> .
@@ -30,8 +29,10 @@
     rdfs:label "Custom ontology for battery production equipment" ;
     rdfs:comment "An extension of the EMMO ontology defining the equipment and processes for the battery production equipment." ;
     dcterms:title "Custom ontology for describing battery production equipment"@en ;
+    dcterms:description "An extension of the EMMO ontology defining the equipment, devices, measurement and command data, and processes for battery production equipment."@en ;
+    dcterms:bibliographicCitation "SINTEF (2025). Custom ontology for describing battery production equipment (version 1.0.0). https://w3id.org/equipment/public/ontology/1.0.0"@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    vann:preferredNamespacePrefix "coater" ;
+    vann:preferredNamespacePrefix "equipment" ;
     vann:preferredNamespaceUri <https://w3id.org/equipment/public/ontology#> ;
     dcterms:created "2025-10-23"^^xsd:date ;
     dcterms:issued "2025-10-23"^^xsd:date ;
