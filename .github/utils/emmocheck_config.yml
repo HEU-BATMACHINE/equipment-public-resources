@@ -1,0 +1,7 @@
+# Configuration for emmocheck, used by .github/workflows/ci_tests.yml
+skip:
+  # equipment.ttl uses the equipment: namespace (https://w3id.org/batteryequipment/public/ontology#),
+  # which differs from the ontology IRI (https://w3id.org/equipment/public/ontology)
+  - test_namespace
+  # Quantity dimensions are defined in the imported EMMO units, not in equipment.ttl
+  - test_quantity_dimension
